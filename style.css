@@ -1,0 +1,235 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #B0C4DE; 
+}
+
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+
+header a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+
+header a:hover {
+  background-color: #555;
+  border-radius: 4px;
+}
+
+
+main {
+  margin-top: 70px;
+  text-align: center;
+  padding: 20px;
+}
+
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.container-produtos {
+  display: flex;
+  justify-content: center;  /* centraliza horizontalmente */
+  gap: 40px;                /* espaço entre os produtos */
+  flex-wrap: wrap;           /* quebra linha em telas pequenas */
+  margin-top: 20px;
+}
+
+/* Cada produto */
+.produto {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  width: 320px;             /* deixa maior */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* centraliza conteúdo */
+}
+
+.produto img {
+  width: 100%;              /* preenche todo o div */
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.produto h3 {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.produto p {
+  font-size: 1em;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.botao:hover {
+  background-color: #555;
+}
+
+/* Responsividade: produtos empilham em telas pequenas */
+@media (max-width: 700px) {
+  .container-produtos {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .produto {
+    width: 80%;
+  }
+}
+
+.sobre {
+  max-width: 800px;
+  margin: 100px auto 50px auto; /* centraliza e deixa espaço do header */
+  padding: 20px;
+  text-align: center;
+}
+
+.sobre h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.sobre p {
+  font-size: 1.1em;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.sobre-img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+body {
+  background-color: #B0C4DE;
+  font-family: 'Georgia', 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+header a.ativo {
+  text-decoration: underline;
+}
+
+main.contato {
+  max-width: 700px;
+  margin: 100px auto 50px auto;
+  padding: 20px;
+  text-align: center;
+  color: #222;
+}
+
+main.contato h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+main.contato p {
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.botao {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.botao:hover {
+  background-color: #555;
+}
+
+.voltar {
+  display: inline-block;
+  margin-top: 20px;
+  color: #333;
+  text-decoration: none;
+}
+
+.voltar:hover {
+  text-decoration: underline;
+}
